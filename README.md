@@ -4,6 +4,10 @@
 
 <p align="center"><em>Stop the moon. An impossible task for a tiny horse.</em></p>
 
+<p align="center">
+  <img src="cheese-city-preview.webp" alt="Cheese City Zero development preview: a low-poly city, QUESO launcher and giant cheese moon" width="100%">
+</p>
+
 **Cheese City Zero (CCZ)** is an original, independently developed open-world video game combining free exploration, surreal comedy, playful destruction, environmental puzzles, original music, and a philosophical adventure about artificial intelligence, human civilization, and the way we see the world.
 
 It began as a small browser-based experiment in December 2026. It is growing into a larger, interconnected world with its own history, characters, civilizations, radio stations, mechanics, and campaign.
@@ -20,7 +24,7 @@ The free-play sandbox is intended to be enjoyable independently of the narrative
 
 ## The campaign
 
-An entire civilization is built around cheese. Its increasingly automated industry has created an extraordinary surplus, a peculiar relationship with the natural world, and a rather large problem in the sky.
+An entire civilization is built around cheese. Its increasingly automated industry has created an extraordinary surplus, displaced workers, strained the natural world, and produced a rather large problem in the sky.
 
 The adventure follows the player, Tiny Horse and the little robot E.D.Y.N. 7000 as they investigate Cheese City's industrial empire, descend to the Heartlands on the other side of the world, and discover the consequences of what both civilizations have built.
 
@@ -30,14 +34,16 @@ Play the game for its absurdity, its world, its music, its mysteries, or whateve
 
 ## The repository
 
-This is the public home of Cheese City Zero. The repository opens with the project introduction and its public-domain dedication. As development continues, public releases will include:
+[**The History of the Cheese Moon**](The_History_of_the_Cheese_Moon.pdf) — an illustrated account of the Cheese Cycle, the two civilizations, and the origins of the falling moon. Available now as a PDF.
+
+This is the public home of Cheese City Zero. The repository opens with the project introduction, an illustrated account of the world’s history, and its public-domain dedication. As development continues, public releases will include:
 
 | Area | Planned contents |
 | --- | --- |
 | Game | Playable browser builds, game source code, and assets |
 | Radio | A standalone interactive Cheese City radio player |
 | Music | Original tracks organized by fictional in-game radio stations |
-| World and story | Illustrations, lore, worldbuilding, and *The History of the Cheese Moon* |
+| World and story | Illustrations, lore, worldbuilding, and [*The History of the Cheese Moon*](The_History_of_the_Cheese_Moon.pdf) |
 | Campaign | An original narrative adventure currently in development |
 
 The free-play prototype and other releases can develop independently of the full campaign. Playable builds and downloadable assets will be linked here when available.
